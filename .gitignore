@@ -15,4 +15,8 @@ build/
 bin/
 out/
 
+*.out
+*.o
 *.dSYM/
+Contents/
+.DS_Store
