@@ -8,7 +8,7 @@ using std::format;
 
 int main() {
     int x;
-    x = 42;
+    x = 42 * 2;
 
     auto str = format("x is {}\n", x);
     cout << str;
